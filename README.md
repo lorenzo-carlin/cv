@@ -32,12 +32,12 @@ programming, optimization, data science and artificial intelligence.
   <tr>
     <td align="center">🥇</td>
     <td><b>Gold Medal</b></td>
-    <td>Italian Olympiads in Informatics in Teams · 2023</td>
+    <td>Italian Olympiads in Informatics in Teams (OIS) · 2023 · Team: "Galilei..."</td>
   </tr>
   <tr>
     <td align="center">🥈</td>
     <td><b>Silver Medal</b></td>
-    <td>Italian Olympiad in Informatics · 2024</td>
+    <td>Italian Olympiad in Informatics (OII) · 2024</td>
   </tr>
   <tr>
     <td align="center">🏅</td>
@@ -47,12 +47,12 @@ programming, optimization, data science and artificial intelligence.
   <tr>
     <td align="center">🏕️</td>
     <td><b>Selection Camp</b></td>
-    <td>Italian Olympiad in Informatics · 2025</td>
+    <td>Italian Olympiad in Informatics (OII) · 2025</td>
   </tr>
   <tr>
     <td align="center">🏆</td>
     <td><b>SWERC</b></td>
-    <td>ICPC Southwestern Europe Regional Contest · 2026 · 29th of 156 teams</td>
+    <td>ICPC Southwestern Europe Regional Contest · 2026 · 29th of 156 teams · Team: "O(tn)"</td>
   </tr>
   <tr>
     <td align="center">🎓</td>
